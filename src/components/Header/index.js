@@ -10,30 +10,30 @@ const Header = props => {
   }
 
   return (
-    <nav className='nav-header'>
-      <div className='nav-content'>
-        <Link to='/'>
+    <nav className="nav-header">
+      <div className="nav-content">
+        <Link to="/">
           <img
-            className='website-logo'
-            src='https://assets.ccbp.in/frontend/react-js/logo-img.png'
-            alt='website logo'
+            className="website-logo"
+            src="https://assets.ccbp.in/frontend/react-js/logo-img.png"
+            alt="website logo"
           />
         </Link>
-        <ul className='nav-menu'>
+        <ul className="nav-menu">
           <li>
-            <Link to='/' className='nav-link'>
+            <Link to="/" className="nav-link">
               Home
             </Link>
           </li>
           <li>
-            <Link to='/jobs' className='nav-link'>
+            <Link to="/jobs" className="nav-link">
               Jobs
             </Link>
           </li>
           <li>
             <button
-              type='button'
-              className='logout-button'
+              type="button"
+              className="logout-button"
               onClick={onClickLogout}
             >
               Logout
